@@ -1,0 +1,24 @@
+{
+  "id": "gamebox.ea",
+  "platform": "ea",
+  "storeId": 3,
+  "type": "store",
+  "name": "EA",
+  "author": "GameBOX",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "platforms": [
+    "windows-x64"
+  ],
+  "entryPoint": "plugin.exe",
+  "capabilities": [
+    "authentication",
+    "library",
+    "getInstalledGames",
+    "install",
+    "launch"
+  ],
+  "maxDownloads": 1,
+  "progressScope": "absoluteBytes",
+  "dependencies": []
+}
